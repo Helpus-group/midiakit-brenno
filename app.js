@@ -11,8 +11,8 @@ const CONFIG = {
   soundcloud: "https://soundcloud.com/brenno-gurgel",
   youtube: "https://www.youtube.com/@brennogurgeloficial",
   beatport: "https://www.beatport.com/artist/brenno-gurgel",
-  goback: "https://www.beatport.com/artist/brenno-gurgel", // trocar pelo link da faixa Go Back
-  gobackCapa: "", // ex.: "assets/capas/go-back.webp" (vazio = logo sobre azul)
+  goback: "https://www.beatport.com/pt/release/go-back/7720325",
+  gobackCapa: "assets/capas/go-back.webp",
 };
 
 /* Spotify · últimos lançamentos (mais novo primeiro). id = código da faixa no link do Spotify */

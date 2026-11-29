@@ -275,7 +275,8 @@ section { position: relative; padding: clamp(80px, 12vw, 160px) var(--margem); }
 .chart { display: grid; grid-template-rows: auto 1fr; border-radius: 20px; overflow: hidden; background: #fff; color: var(--preto); transition: transform .5s var(--ease), box-shadow .5s; box-shadow: 0 30px 60px -30px rgb(0 0 0 / .5); }
 .chart:hover { transform: translateY(-4px); }
 .chart-capa { position: relative; aspect-ratio: 16 / 10; background: var(--azul-escuro) url("assets/logo/logo-branco.webp") center / 46% no-repeat; overflow: hidden; }
-.chart-capa img { width: 100%; height: 100%; object-fit: cover; }
+.chart-capa img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; transition: transform .8s var(--ease); }
+.chart:hover .chart-capa img { transform: scale(1.04); }
 .chart-txt { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "olho olho" "pos genero" "pos faixa"; column-gap: 18px; align-items: end; padding: 22px 24px 24px; }
 .chart-olho { grid-area: olho; color: var(--azul); margin-bottom: 10px; }
 .chart-pos { grid-area: pos; font: 600 clamp(3.4rem, 6vw, 5rem)/.85 var(--fonte-titulo); letter-spacing: -.06em; color: var(--azul); }
