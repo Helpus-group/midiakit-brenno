@@ -233,6 +233,7 @@ section { position: relative; padding: clamp(80px, 12vw, 160px) var(--margem); }
 
 /* ---------- galeria (branco) ---------- */
 .galeria-trilho { margin: 0 calc(var(--margem) * -1); }
+.galeria-dica { display: none; }
 .galeria-trilho .foto { margin: 0; height: clamp(300px, 60svh, 580px); }
 .galeria-trilho .foto img { height: 100%; width: auto; max-width: none; border-radius: 12px; user-select: none; -webkit-user-drag: none; }
 
@@ -361,7 +362,13 @@ section { position: relative; padding: clamp(80px, 12vw, 160px) var(--margem); }
   .num-card .cx-hr-rodape { font-size: .54rem; gap: 6px; }
   .num-card .cx-hr-frente h3 { font-size: clamp(2rem, 10vw, 2.6rem); }
   .cabine-acordeao { min-height: 0; }
-  .galeria-trilho .foto { height: 54svh; }
+  .galeria-dica { display: block; margin: -8px 0 16px; color: var(--texto-2); }
+  .galeria-trilho.cx-drs { overflow-x: auto; scroll-snap-type: x mandatory; touch-action: pan-x pan-y; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .galeria-trilho.cx-drs::-webkit-scrollbar { display: none; }
+  .galeria-trilho .cx-drs-trilho { transform: none !important; align-items: center; padding: 0 var(--margem); }
+  .galeria-trilho .cx-drs-cursor { display: none; }
+  .galeria-trilho .foto { height: auto; scroll-snap-align: center; flex: none; }
+  .galeria-trilho .foto img { width: auto; height: auto; max-width: 84vw; max-height: 62svh; }
   .hero-rolar { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
