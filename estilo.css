@@ -117,7 +117,7 @@ section { position: relative; padding: clamp(80px, 12vw, 160px) var(--margem); }
 .hero-campo { position: absolute !important; inset: 0; z-index: 0; }
 .hero-veu { position: absolute; inset: 0; z-index: 2; pointer-events: none;
   background:
-    linear-gradient(90deg, rgb(5 6 12 / .85) 0%, rgb(5 6 12 / .35) 38%, transparent 60%),
+    linear-gradient(90deg, rgb(5 6 12 / .85) 0%, rgb(5 6 12 / .3) 34%, transparent 50%),
     linear-gradient(180deg, rgb(5 6 12 / .6) 0%, transparent 20%),
     linear-gradient(0deg, var(--preto) 0%, transparent 28%);
 }
@@ -137,11 +137,11 @@ section { position: relative; padding: clamp(80px, 12vw, 160px) var(--margem); }
 .hero-agora:hover { border-color: #fff; }
 .hero-agora b { font-size: 1.1rem; font-weight: 500; letter-spacing: -.02em; }
 .hero-agora .mono { color: var(--texto-2); font-size: .64rem; }
-.hero-foto { position: absolute; z-index: 1; top: 0; right: 0; bottom: 0; width: 56%; pointer-events: none;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 42%), linear-gradient(0deg, transparent 0%, #000 30%);
-  -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent 0%, #000 42%), linear-gradient(0deg, transparent 0%, #000 30%); mask-composite: intersect; }
-.hero-foto img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 26%; filter: grayscale(1) contrast(1.15) brightness(1.05); }
-.hero-foto::after { content: ""; position: absolute; inset: 0; background: var(--azul); mix-blend-mode: color; opacity: .55; }
+.hero-foto { position: absolute; z-index: 1; top: 0; right: 0; bottom: 0; width: 62%; pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 32%), linear-gradient(0deg, transparent 0%, #000 30%);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent 0%, #000 32%), linear-gradient(0deg, transparent 0%, #000 30%); mask-composite: intersect; }
+.hero-foto img { width: 100%; height: 100%; object-fit: cover; object-position: 46% 30%; filter: grayscale(1) contrast(1.1) brightness(1.3); }
+.hero-foto::after { content: ""; position: absolute; inset: 0; background: var(--azul); mix-blend-mode: color; opacity: .5; }
 .hero-rolar { position: absolute; z-index: 3; left: 50%; bottom: 22px; transform: translateX(-50%); color: var(--texto-2); display: grid; justify-items: center; gap: 8px; }
 .hero-rolar::after { content: ""; width: 1px; height: 34px; background: linear-gradient(var(--texto-2), transparent); animation: desce 2.2s var(--ease) infinite; transform-origin: top; }
 @keyframes desce { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
@@ -337,7 +337,10 @@ section { position: relative; padding: clamp(80px, 12vw, 160px) var(--margem); }
   .topo-logo { margin-right: auto; }
   .release-grade { grid-template-columns: 1fr; }
   .hero { align-items: end; }
-  .hero-foto { width: 100%; bottom: 30%;
+  .hero-foto { width: 100%; bottom: 34%;
+    }
+  .hero-foto img { object-position: 44% 20%; }
+  .hero-foto {
     -webkit-mask-image: linear-gradient(0deg, transparent 0%, #000 40%); mask-image: linear-gradient(0deg, transparent 0%, #000 40%); }
   .hero-conteudo { align-self: end; padding-top: 0; padding-bottom: 70px; }
 }
