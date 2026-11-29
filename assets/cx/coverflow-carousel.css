@@ -1,0 +1,18 @@
+/* Coverflow Carousel · cx-cfc */
+.cx-cfc { --cx-cfc-w: 240px; --cx-cfc-raio: 24px; display: grid; gap: 22px; overflow: hidden; padding: 34px 0; border-radius: var(--raio); }
+.cx-cfc-tit { margin: 0; text-align: center; font: 700 clamp(26px, 3.6vw, 46px)/1 var(--fonte-titulo); letter-spacing: -.02em; }
+.cx-cfc-palco { display: grid; justify-items: center; cursor: grab; outline: none; user-select: none; }
+.cx-cfc-palco.is-arrastando { cursor: grabbing; }
+.cx-cfc-card { grid-area: 1 / 1; position: relative; width: min(var(--cx-cfc-w), 58vw); aspect-ratio: 3 / 4; border-radius: var(--cx-cfc-raio); overflow: hidden; background: var(--fundo-2); box-shadow: 0 24px 50px -24px rgb(0 0 0 / .7); cursor: pointer; }
+.cx-cfc-card img, .cx-cfc-card video { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+.cx-cfc-leg { position: absolute; inset: auto 0 0; padding: 50px 18px 16px; display: grid; gap: 3px; color: #fff; background: linear-gradient(transparent, rgb(0 0 0 / .7)); opacity: 0; transform: translateY(8px); transition: opacity .4s, transform .5s var(--ease); }
+.cx-cfc-card.is-ativo .cx-cfc-leg { opacity: 1; transform: none; }
+.cx-cfc-leg b { font: 600 17px/1.15 var(--fonte-titulo); } .cx-cfc-leg span { font-size: 13px; opacity: .8; }
+.cx-cfc-setas { display: flex; gap: 10px; justify-content: center; }
+.cx-cfc-setas button { width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--linha); background: color-mix(in srgb, var(--fundo-2) 80%, transparent); color: var(--texto); display: grid; place-items: center; cursor: pointer; transition: background .3s, color .3s, transform .3s var(--ease); backdrop-filter: blur(8px); }
+.cx-cfc-setas button:hover { background: var(--acento); color: var(--acento-texto); border-color: transparent; }
+.cx-cfc-setas button:active { transform: scale(.92); }
+.cx-cfc-setas svg { width: 20px; height: 20px; }
+.cx-cfc-pontos { display: flex; gap: 8px; justify-content: center; }
+.cx-cfc-pontos button { width: 8px; height: 8px; padding: 0; border-radius: 99px; border: 0; background: var(--linha); cursor: pointer; transition: width .4s var(--ease), background .3s; }
+.cx-cfc-pontos button.is-ativo { width: 26px; background: var(--acento); }

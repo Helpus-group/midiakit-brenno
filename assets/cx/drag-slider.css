@@ -1,0 +1,17 @@
+/* Drag Slider · cx-drs */
+.cx-drs { --cx-drs-gap: 20px; --cx-drs-m: var(--gutter, 24px); --cx-drs-cc: var(--acento); --cx-drs-ct: var(--acento-texto); position: relative; overflow: hidden; outline: none; user-select: none; touch-action: pan-y; }
+.cx-drs.tem-cursor, .cx-drs.tem-cursor * { cursor: none; }
+.cx-drs:focus-visible { outline: 2px solid var(--acento); outline-offset: 4px; }
+.cx-drs-trilho { display: flex; gap: var(--cx-drs-gap); width: max-content; padding: 0 var(--cx-drs-m); will-change: transform; }
+.cx-drs-item { flex: none; }
+.cx-drs-item img { pointer-events: none; }
+@media (hover: none) { .cx-drs { overflow-x: auto; scrollbar-width: none; } }
+.cx-drs-cursor { position: absolute; left: 0; top: 0; z-index: 5; pointer-events: none; width: 0; height: 0; display: flex; align-items: center; justify-content: center; gap: 6px;
+  font: 600 13px/1 var(--fonte-texto); color: var(--cx-drs-ct); white-space: nowrap; opacity: 0; transition: opacity .25s; }
+.cx-drs-cursor::before { content: ""; position: absolute; left: -48px; top: -48px; width: 96px; height: 96px; border-radius: 50%; background: var(--cx-drs-cc); transform: scale(0); transition: transform .35s var(--ease); }
+.cx-drs-cursor > span { position: relative; }
+.cx-drs.is-sobre .cx-drs-cursor { opacity: 1; }
+.cx-drs.is-sobre .cx-drs-cursor::before { transform: scale(1); }
+.cx-drs.is-arrastando .cx-drs-cursor::before { transform: scale(.8); }
+/* card de exemplo */
+.cx-drs-item.cx-drs-card { width: min(320px, 72vw); display: grid; gap: 12px; }

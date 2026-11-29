@@ -1,0 +1,13 @@
+/* Hover to Reveal Card · cx-hover-reveal-card */
+.cx-hover-reveal-card { --cx-hr-cor: var(--acento); --cx-hr-texto: var(--acento-texto); position: relative; width: 340px; max-width: 100%; aspect-ratio: 4 / 5; border-radius: 22px; overflow: hidden; outline: none; cursor: default; }
+.cx-hr-camada { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 12px; padding: 26px; }
+.cx-hr-frente { background: var(--fundo-2); border: 1px solid var(--linha); border-radius: inherit; color: var(--texto); transition: transform .7s var(--ease), opacity .5s; }
+.cx-hr-verso { background: var(--cx-hr-cor); color: var(--cx-hr-texto); clip-path: inset(100% 0 0 0 round 22px); transition: clip-path .7s cubic-bezier(.7, 0, .2, 1); }
+.cx-hr-selo { align-self: flex-start; font: 600 12px/1 var(--fonte-texto); padding: 7px 11px; border-radius: 999px; box-shadow: inset 0 0 0 1px currentColor; opacity: .8; }
+.cx-hr-camada h3 { margin: auto 0 0; font: 700 clamp(26px, 3vw, 34px)/1.05 var(--fonte-titulo); letter-spacing: -.025em; }
+.cx-hr-camada p { margin: 0; opacity: .8; }
+.cx-hr-rodape { display: flex; justify-content: space-between; padding-top: 14px; border-top: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 22%, transparent); font: 500 13px/1 var(--fonte-texto); opacity: .75; }
+.cx-hover-reveal-card:hover .cx-hr-verso, .cx-hover-reveal-card:focus-visible .cx-hr-verso, .cx-hover-reveal-card.is-aberto .cx-hr-verso { clip-path: inset(0 0 0 0 round 22px); }
+.cx-hover-reveal-card:hover .cx-hr-frente, .cx-hover-reveal-card.is-aberto .cx-hr-frente { transform: translateY(-14%) scale(.94); opacity: .4; }
+.cx-hover-reveal-card:focus-visible { outline: 2px solid var(--acento); outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { .cx-hr-verso { clip-path: none; opacity: 0; transition: opacity .3s; } .cx-hover-reveal-card:hover .cx-hr-verso { opacity: 1; } .cx-hr-frente { transition: none; } }

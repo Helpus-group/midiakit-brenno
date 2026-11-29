@@ -1,0 +1,16 @@
+/* Dither Shader · cx-dither-shader
+   Transforma uma foto em pontilhado de duas cores (estilo impressão antiga / tela de 1 bit). */
+.cx-dither-shader {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--fundo);
+}
+.cx-dither-shader canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+.cx-dither-shader img.cx-ds-fonte { display: none; }
