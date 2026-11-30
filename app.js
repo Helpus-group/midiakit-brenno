@@ -10,7 +10,7 @@ const CONFIG = {
   spotify: "https://open.spotify.com/artist/46YStZu1lAVRHHvciHIM7e",
   soundcloud: "https://soundcloud.com/brenno-gurgel",
   youtube: "https://www.youtube.com/@brennogurgeloficial",
-  beatport: "https://www.beatport.com/artist/brenno-gurgel",
+  beatport: "https://www.beatport.com/pt/artist/brenno-gurgel/1109021",
   goback: "https://www.beatport.com/pt/release/go-back/7720325",
   gobackCapa: "assets/capas/go-back.webp",
 };
