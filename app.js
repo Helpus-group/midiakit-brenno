@@ -17,6 +17,7 @@ const CONFIG = {
 
 /* Spotify · últimos lançamentos (mais novo primeiro). id = código da faixa no link do Spotify */
 const SPOTIFY = [
+  { faixa: "Go Back (Radio Edit)", artistas: "Brenno Gurgel", selo: "", data: "dez 2026", capa: "go-back", id: "5SclWpLaHtMoTeETKBsRF8" },
   { faixa: "This Is House", artistas: "Brenno Gurgel", selo: "Trancoso Recordings", data: "out 2026", capa: "this-is-house", id: "6hXNPfPgbM7nTB321lBIBe" },
   { faixa: "No Rules", artistas: "Veltron, Brenno Gurgel", selo: "Loop Play Records", data: "set 2026", capa: "no-rules", id: "7e0PnrAC1zK22Zug86fPA5" },
   { faixa: "Chase The Night", artistas: "Veltron, Brenno Gurgel", selo: "", data: "jul 2026", capa: "chase-the-night", id: "3Ia1PBUn7nKCP19LwqCKH0" },
